@@ -100,7 +100,7 @@ resource "yandex_compute_instance" "nat_b" {
   name        = "nat-b"
   hostname    = "nat-b"
   platform_id = "standard-v3"
-  zone        = "ru-central1-b"
+  zone        = "ru-central1-f"
 
   resources {
     cores  = 2
