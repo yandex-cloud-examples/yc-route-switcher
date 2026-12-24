@@ -26,7 +26,7 @@ resource "yandex_vpc_subnet" "public_subnet_a" {
 resource "yandex_vpc_subnet" "public_subnet_b" {
   folder_id = var.folder_id
   name           = var.public_subnet_b_name
-  zone           = "ru-central1-b"
+  zone           = "ru-central1-d"
   network_id     = yandex_vpc_network.vpc.id
   v4_cidr_blocks = [var.public_subnet_b_cidr]
 }
@@ -57,7 +57,7 @@ resource "yandex_vpc_address" "public_ip_nat_b" {
   name = "public-ip-nat-b"
   folder_id = var.folder_id
   external_ipv4_address {
-    zone_id = "ru-central1-b"
+    zone_id = "ru-central1-d"
   }
 }
 
