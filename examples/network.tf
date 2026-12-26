@@ -8,7 +8,7 @@ resource "yandex_vpc_network" "vpc" {
 resource "yandex_vpc_subnet" "private_subnet_a" {
   folder_id = var.folder_id
   name           = var.private_subnet_a_name
-  zone           = "ru-central1-a"
+  zone           = var.zone_a
   network_id     = yandex_vpc_network.vpc.id
   v4_cidr_blocks = [var.private_subnet_a_cidr]
   route_table_id = yandex_vpc_route_table.nat_instance_rt.id
@@ -18,7 +18,7 @@ resource "yandex_vpc_subnet" "private_subnet_a" {
 resource "yandex_vpc_subnet" "public_subnet_a" {
   folder_id = var.folder_id
   name           = var.public_subnet_a_name
-  zone           = "ru-central1-a"
+  zone           = var.zone_a
   network_id     = yandex_vpc_network.vpc.id
   v4_cidr_blocks = [var.public_subnet_a_cidr]
 }
@@ -26,7 +26,7 @@ resource "yandex_vpc_subnet" "public_subnet_a" {
 resource "yandex_vpc_subnet" "public_subnet_b" {
   folder_id = var.folder_id
   name           = var.public_subnet_b_name
-  zone           = "ru-central1-b"
+  zone           = var.zone_b
   network_id     = yandex_vpc_network.vpc.id
   v4_cidr_blocks = [var.public_subnet_b_cidr]
 }
@@ -48,7 +48,7 @@ resource "yandex_vpc_address" "public_ip_nat_a" {
   name = "public-ip-nat-a"
   folder_id = var.folder_id
   external_ipv4_address {
-    zone_id = "ru-central1-a"
+    zone_id = var.zone_a
   }
 }
 
@@ -57,7 +57,7 @@ resource "yandex_vpc_address" "public_ip_nat_b" {
   name = "public-ip-nat-b"
   folder_id = var.folder_id
   external_ipv4_address {
-    zone_id = "ru-central1-b"
+    zone_id = var.zone_b
   }
 }
 

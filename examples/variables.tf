@@ -10,6 +10,18 @@ variable "vpc_name" {
   default = null
 }
 
+// availability zone for resources in subnet a
+variable "zone_a" {
+  type = string
+  default = null
+}
+
+// availability zone for resources in subnet b
+variable "zone_b" {
+  type = string
+  default = null
+}
+
 // list of trusted public IP addresses for connection to NAT-instances 
 variable "trusted_ip_for_mgmt" {
   type = list(string)

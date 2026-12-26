@@ -33,7 +33,7 @@ resource "yandex_compute_instance" "test_vm" {
   name        = "test-vm"
   hostname    = "test-vm"
   platform_id = "standard-v3"
-  zone        = "ru-central1-a"
+  zone        = var.zone_a
 
   resources {
     cores  = 2
@@ -65,7 +65,7 @@ resource "yandex_compute_instance" "nat_a" {
   name        = "nat-a"
   hostname    = "nat-a"
   platform_id = "standard-v3"
-  zone        = "ru-central1-a"
+  zone        = var.zone_a
 
   resources {
     cores  = 2
@@ -100,7 +100,7 @@ resource "yandex_compute_instance" "nat_b" {
   name        = "nat-b"
   hostname    = "nat-b"
   platform_id = "standard-v3"
-  zone        = "ru-central1-b"
+  zone        = var.zone_b
 
   resources {
     cores  = 2
