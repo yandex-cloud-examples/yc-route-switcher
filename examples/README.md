@@ -109,7 +109,7 @@
     | `private_subnet_a_name` | Название подсети в первой зоне доступности для размещения ресурсов, которым требуется доступ в интернет. В этой подсети будет развернута тестовая ВМ. | `"private-a"` |
     | `private_subnet_a_cidr` | IP-адрес и маска для подсети `private_subnet_a_name` с тестовой ВМ | `"10.160.1.0/24"` |
     | `public_subnet_a_name` | Название подсети в первой зоне доступности для размещения NAT-инстанса NAT-A | `"public-a"` |
-    | `private_subnet_a_cidr` | IP-адрес и маска для подсети `private_subnet_a_name` c NAT-инстансом NAT-A | `"172.16.1.0/24"` |
+    | `public_subnet_a_cidr` | IP-адрес и маска для подсети `public_subnet_a_name` c NAT-инстансом NAT-A | `"172.16.1.0/24"` |
     | `public_subnet_b_name` | Название подсети во второй зоне доступности для размещения NAT-инстанса NAT-B | `"public-b"` |
     | `public_subnet_b_cidr` | IP-адрес и маска для подсети `public_subnet_b_name` c NAT-инстансом NAT-B | `"172.16.2.0/24"` |
 
